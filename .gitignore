@@ -1,0 +1,18 @@
+# Dependencias de Composer
+/vendor/
+
+# Logs y caché
+/logs/
+/tmp/
+
+# Archivos de configuración sensibles
+.env
+.env.local
+
+# Archivos de base de datos
+*.sql
+
+# Archivos de IDEs y editores
+.vscode/
+.idea/
+*.swp
